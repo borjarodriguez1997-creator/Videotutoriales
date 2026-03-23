@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso JS</title>
+    <style>
+        img {width: 200px; height: 200px}
+        .importante {color: blue; background-color: lightblue;}
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Título</h1>
+    <h1 id="titulo2">Título</h1>
+    <p>Usuario: <input type="text" id="usuario" value="Pepe"></p>
+    <img id="imagen" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Campo_de_Criptana_Molinos_de_Viento_1.jpg" alt="">
+    <button onclick="cambiaImagen()">Cambia Imagen</button>
+    <button onclick="cambiaValor()">Cambia valor</button>
+    <button onclick="cambiaColor()">Cambia color</button>
+    <button onclick="ocultarImagen()">Ocultar imagen</button>
+    <button onclick="aplicaClase()">Aplica Clase</button>
+    <button onclick="nuevoHTML()">Nuevo HTML</button> 
+    <p>Idioma: <select onchange="cambiaIdioma()" id="idioma">
+        <option value="es">Español</option>
+        <option value="en">Inglés</option>
+    </select></p>
+
+    <script type="text/Javascript">
+        /** propiedad innerHTML **/
+        function cambiaTitulo(){
+            let titulo=document.getElementbyID("titulo");
+            titulo.innerHTML = "Título NUEVO"
+        }
+        /** atributos html: ej src o value **/
+        function cambiaImagen(){
+            document.getElementbyID("imagen").src = "
+            https://Estaticos.muyhistoria.es/uploads/images/pyr/57036af75cafe801f93c0be9/c-don-quijote-mancha_0.jpg";
+        }
+        
+        function cambiaValor(){
+            document.getElementByID("usuario").value="admin"
+        }
+        /** propiedades css (se pone .style)  **/
+        function ocultaImagen(){
+            let titulo=document.get.ElementByID("titulo");
+            titulo.style.color = "red";
+            titulo.style.backgroundColor = "yellow";
+            titulo.style.fontSize = "4em";
+            titulo.style.border = "2px solid red";
+        }
+
+        function ocultaImagen() {
+            document.getElementByID("imagen").style.display ="none";
+        }
+
+        /** aplicar una clase a un elemento **/
+        function aplicaClase() {
+            let titulo=document.getElementByID("titulo2");
+            titulo.className 0 "importante";
+            
+        }
+
+        /**Escribir un nuevo HTML **/
+        function nuevoHTML (){
+            document.write("<h1> Nuevo HTML </h1>");
+        }
+    
+        function cambiaIdioma (){
+            let miSelect = document.getElementbyID("idioma");
+            let titulo = document.getElementByID("titulo");
+            if (miSelect.Value=="en"){
+                titulo.innerHTML = "New Title";
+            } else {
+                titulo.innerHTML = "Nuevo título"
+            }
+        }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    </script>
+</body>
+</html>
